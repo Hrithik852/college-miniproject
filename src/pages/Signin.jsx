@@ -111,7 +111,7 @@ const Signin = () => {
             <div className="divider">Or</div>
 
             <button type="button" className="google-btn">
-              <img src={google} alt="G" width="18" />
+              <img src={google} height={30} alt="G"  />
               Sign In with Google
             </button>
           </form>
