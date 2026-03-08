@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import {
   Bell, User, Settings as SettingsIcon,
   ChevronDown, X, Eye, EyeOff, Monitor, Check, Lock, Clock
 } from 'lucide-react';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './SettingsPage.scss';
 
 const STORAGE_KEY = 'app_settings';

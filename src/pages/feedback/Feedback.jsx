@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import {
   MessageSquare, Plus, ChevronRight, Search, Clock, X, Users, BarChart2
 } from 'lucide-react';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './Feedback.scss';
 
 const Feedback = ({ userRole = 'Student' }) => {

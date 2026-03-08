@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import { 
   ChevronLeft, Edit3, Plus, Trash2, Save, X, MoreVertical, ChevronDown
 } from 'lucide-react';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './FeedbackManagement.scss';
 
 const FeedbackManagement = ({ userRole = 'Faculty', mode = 'edit' }) => {

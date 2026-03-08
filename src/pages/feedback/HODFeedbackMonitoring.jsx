@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import {
   BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell,
   PieChart, Pie, Legend
@@ -8,7 +8,7 @@ import {
 import {
   MessageSquare, Users, Star, Trash2, X, ChevronLeft, TrendingUp, Smile
 } from 'lucide-react';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './HODFeedbackMonitoring.scss';
 
 const RATING_COLORS = ['#EF4444', '#F97316', '#EAB308', '#22C55E', '#0E9F8E'];

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import { User, Phone, Mail, ChevronDown, School, CreditCard } from 'lucide-react';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './FacultyProfile.scss';
 
 const ProfilePage = ({ userRole }) => {

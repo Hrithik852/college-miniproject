@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Mail, Lock, Eye, EyeOff, X } from 'lucide-react';
 import { useGoogleLogin } from '@react-oauth/google';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './Login.css';
 
 const DEPARTMENTS = ['cse', 'mech', 'eee', 'ece'];

@@ -1,6 +1,6 @@
 import React, { useContext } from 'react'
-import { NavbarContext } from '../context/NavbarContext'
-import '../Navbar.scss'
+import { NavbarContext } from '@/context/NavbarContext'
+import './Navbar.scss'
 import { useNavigate } from 'react-router-dom'
 const Navbar = () => {
     let Navigate=useNavigate()

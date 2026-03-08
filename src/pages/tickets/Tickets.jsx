@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import {
   Ticket as TicketIcon, Filter, Calendar,
   X, UploadCloud, ChevronRight, CheckCircle2, ChevronDown, Image as ImageIcon, User
 } from 'lucide-react';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './Tickets.scss';
 
 const Tickets = ({ userRole = 'Student' }) => {

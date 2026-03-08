@@ -1,8 +1,8 @@
 import React, { useContext, useEffect } from 'react'
-import { NavbarContext } from '../context/NavbarContext'
+import { NavbarContext } from '@/context/NavbarContext'
 import { Link,useNavigate } from 'react-router-dom'
-import '../Home.scss'
-import homeIMG from '../assets/images/homeIMG.png'
+import './Home.scss'
+import homeIMG from '@/assets/images/homeIMG.png'
 const Home = () => {
    const navigate = useNavigate();
   const { setNavElements } = useContext(NavbarContext)

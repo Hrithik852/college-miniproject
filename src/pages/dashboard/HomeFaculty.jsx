@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import {
   FileText, ClipboardList, MessageSquare, ChevronRight, RefreshCw, TrendingUp, Star
 } from 'lucide-react';
-import axios from '../utils/axios';
-import facultyImage from '../assets/facultyimage.png';
+import axios from '@/utils/axios';
+import facultyImage from '@/assets/facultyimage.png';
 import './HomeFaculty.scss';
 
 const timeAgo = (dateStr) => {

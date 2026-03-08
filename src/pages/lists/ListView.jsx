@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import { Search, Filter, ArrowUpDown, MoreVertical, User } from 'lucide-react';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './ListView.scss';
 
 const ListView = ({ type = 'Student', userRole = 'Faculty' }) => {

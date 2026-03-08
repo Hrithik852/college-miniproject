@@ -4,7 +4,7 @@ import {
   Settings, LogOut, MoreVertical,
   MessageSquare, User, Ticket, ListTodo, List, Layers, Home, FileBarChart
 } from 'lucide-react';
-import axios from '../../utils/axios';
+import axios from '@/utils/axios';
 import './Sidebar.scss';
 
 const Sidebar = ({ activePage = 'profile', userRole = 'Student', isExpanded, onToggle }) => {

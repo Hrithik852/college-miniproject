@@ -1,10 +1,10 @@
 import React, { useContext, useEffect, useState } from 'react';
-import { NavbarContext } from '../context/NavbarContext';
+import { NavbarContext } from '@/context/NavbarContext';
 import { Mail, Lock, Eye, EyeOff } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import '../Signin.scss'; 
-import gradient from '../assets/images/noisy-gradients.png';
-import google from '../assets/images/Google.png';
+import gradient from '@/assets/images/noisy-gradients.png';
+import google from '@/assets/images/Google.png';
 
 const Signin = () => {
   const { setNavElements } = useContext(NavbarContext);

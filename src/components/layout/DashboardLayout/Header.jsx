@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Search, HelpCircle, Bell, User } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
-import axiosInstance from '../../utils/axios';
+import axiosInstance from '@/utils/axios';
 import NotificationPanel from './NotificationPanel';
 import './Header.scss';
 

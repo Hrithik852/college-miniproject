@@ -1,9 +1,9 @@
 import React, { useContext, useEffect, useState } from 'react'
-import { NavbarContext } from '../context/NavbarContext'
+import { NavbarContext } from '@/context/NavbarContext'
 import { Mail, Lock, Eye, EyeOff } from 'lucide-react';
 import '../Signup.scss'
-import gradient from '../assets/images/noisy-gradients.png'
-import google from '../assets/images/Google.png'
+import gradient from '@/assets/images/noisy-gradients.png'
+import google from '@/assets/images/Google.png'
 import { useNavigate } from 'react-router-dom';
 const Signup = () => {
     let Navigate=useNavigate();

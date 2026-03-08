@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { Mail, Lock, Eye, EyeOff, User, Building, Calendar } from 'lucide-react';
 import { useGoogleLogin } from '@react-oauth/google';
-import axios from '../utils/axios';
+import axios from '@/utils/axios';
 import './SignupForm.css';
 
 const SignupForm = () => {

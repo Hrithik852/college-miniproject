@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import {
   Users, AlertCircle, ChevronRight, ShieldCheck,
   Building2, BarChart3, Briefcase
 } from 'lucide-react';
-import axios from '../utils/axios';
-import './StudentHome.scss'; 
+import axios from '@/utils/axios';
+import './Dashboard.scss'; 
 import { useNavigate } from 'react-router-dom';
-import principalImage from '../assets/principalimage.png';
+import principalImage from '@/assets/principalimage.png';
 
 
 const HomePrincipal = () => {

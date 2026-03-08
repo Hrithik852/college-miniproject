@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import DashboardLayout from '../components/DashboardLayout/DashboardLayout';
+import DashboardLayout from '@/components/layout/DashboardLayout/DashboardLayout';
 import { 
   FileText, AlertCircle, ChevronRight, CheckCircle2, MessageSquare, 
   Clock, ArrowUpRight
 } from 'lucide-react';
-import axios from '../utils/axios';
-import studentImage from '../assets/studentimage.png';
+import axios from '@/utils/axios';
+import studentImage from '@/assets/studentimage.png';
 
-import './StudentHome.scss';
+import './Dashboard.scss';
 
 const HomeStudent = () => {
   const navigate = useNavigate();
