@@ -1,3 +1,5 @@
+@use "sass:color";
+
 $primary-color: #0E9F8E;
 $bg-color: #FFF8F8;
 $text-primary: #1A3E3B;
@@ -39,7 +41,7 @@ $card-bg: #FFFFFF;
           background-color: $primary-color;
           color: white;
           border: none;
-          &:hover { background-color: darken($primary-color, 5%); }
+          &:hover { background-color: color.adjust($primary-color, $lightness: -5%); }
         }
 
         &.outline {

@@ -1,3 +1,5 @@
+@use "sass:color";
+
 $primary: #0E9F8E;
 $border: #E5E7EB;
 $text-main: #111827;
@@ -101,7 +103,7 @@ $shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 
   &--unread {
     background: $bg-unread;
-    &:hover { background: darken($bg-unread, 2%); }
+    &:hover { background: color.adjust($bg-unread, $lightness: -2%); }
   }
 
   &__icon {
