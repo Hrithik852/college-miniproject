@@ -1,7 +1,7 @@
 import React, { useContext, useEffect } from 'react'
-import { NavbarContext } from '../context/NavbarContext'
+import { NavbarContext } from '@/context/NavbarContext'
 import { Link } from 'react-router-dom'
-import '../AboutUs.scss'
+import './AboutUs.scss'
 const AboutUs = () => {
   const { setNavElements } = useContext(NavbarContext)
 

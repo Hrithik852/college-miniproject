@@ -1,8 +1,8 @@
 import React, { useContext, useEffect } from 'react'
-import { NavbarContext } from '../context/NavbarContext'
+import { NavbarContext } from '@/context/NavbarContext'
 import { Link,useNavigate } from 'react-router-dom'
-import '../Home.scss'
-import homeIMG from '../assets/images/homeIMG.png'
+import './Home.scss'
+import homeIMG from '@/assets/images/homeIMG.png'
 const Home = () => {
    const navigate = useNavigate();
   const { setNavElements } = useContext(NavbarContext)
@@ -18,7 +18,7 @@ const Home = () => {
       <Link key="help" to="/HowWeCanHelp" className="nav-link">
         How We Can Help
       </Link>,
-      <Link key="getstarted" to="/Login" className="btn-secondary">
+      <Link key="getstarted" to="/signup" className="btn-secondary">
         Get Started
       </Link>
     ])
@@ -33,9 +33,9 @@ const Home = () => {
         <p className='home-text'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur nam iure consequuntur molestiae! Illum iure ipsum veniam pariatur neque? Amet, velit? Sequi nulla exercitationem nostrum?</p>
         <div className='home-buttons'>
             <button onClick={
-                ()=>{navigate("/signin");}} className='home-button-1'>Sign in</button>
+                ()=>{navigate("/signup");}} className='home-button-1'>Sign up</button>
             <button onClick={
-                ()=>{navigate("/login");}}  className='home-button-2'>Signup</button>
+                ()=>{navigate("/login");}}  className='home-button-2'>login</button>
 
         </div>
       </div>
